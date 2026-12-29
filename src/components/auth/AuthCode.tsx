@@ -1,4 +1,5 @@
-<div style={{ maxWidth: 340, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+{step === 'profile' && (
+        <div style={{ maxWidth: 340, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
           <h2 style={{ fontSize: 22, fontWeight: 700, margin: '0 0 8px' }}>Добро пожаловать в Zentragram!</h2>
           <p style={{ color: subText, fontSize: 14, textAlign: 'center', margin: '0 0 20px' }}>
             Укажите ваше имя и фамилию. Бонус при регистрации: <b>+1 000 ⭐ Звёзд Zentragram</b>!
